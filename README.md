@@ -31,14 +31,15 @@ flowchart LR
         I1["kibibi-second-brain (Air-Gapped WAL SQLite FTS5/BM25 & D3.js Neural Matrix)"]
         I2["DianiDataScholarOS (Multi-Agent Academic Research OS: SQLite FSM + ChromaDB RAG)"]
         I3["diani-lead-gen (4-Layer Autonomous Enterprise Operations & HITL Agent Swarm)"]
+        I4["hiv-youth-counselor-edge-ai (Flask SSE + llama.cpp + Llama-3.2-1B-Instruct Q4_K_M GGUF)"]
     end
 ```
 
 ---
 
-## Flagship Engineering Repositories (1 to 8)
+## Flagship Engineering Repositories (1 to 9)
 
-Repositories **#1 to #6** represent primary pinned flagships; **#7 and #8** complete the full 8-system engineering portfolio:
+Repositories **#1 to #6** represent primary pinned flagships; **#7 to #9** complete the full 9-system engineering portfolio:
 
 | # | Tier | Repository | Architecture & Scope | Showcase & Publications |
 | :-: | :--- | :--- | :--- | :--- |
@@ -50,6 +51,7 @@ Repositories **#1 to #6** represent primary pinned flagships; **#7 and #8** comp
 | **6** | Pinned Flagship | [**`DianiDataScholarOS`**](https://github.com/mtityox/DianiDataScholarOS) | Independent Multi-Agent Academic Research Operating System driven by a deterministic SQLite Finite State Machine (FSM), ChromaDB RAG, and RBAC. | [Showcase](https://www.dianidatalink.co.ke/products/scholaros) · [Whitepaper](https://www.linkedin.com/pulse/dianidatascholaros-local-first-multi-agent-framework-academic-mtityo-zef9f/) |
 | **7** | Additional Flagship | [**`diani-lead-gen`**](https://github.com/mtityox/diani-lead-gen) | 4-Layer Autonomous Multi-Agent Swarm integrating Firecrawl IT auditing, automated HTML prototype synthesis, AgentMail outreach, MoviePy/PIL video repurposing, and 24/7 Hermes HITL governance. | [Showcase](https://www.dianidatalink.co.ke/products/agent-swarm) · [LinkedIn Overview](https://lnkd.in/p/dQEEPxVD) |
 | **8** | Additional Flagship | [**`DianiDatalink-Aurora-Diary-Planning-App`**](https://github.com/mtityox/DianiDatalink-Aurora-Diary-Planning-App) | Aurora Diary planning and structured productivity companion application. | [Showcase](https://www.dianidatalink.co.ke/products/aurora-diary) · [Repository](https://github.com/mtityox/DianiDatalink-Aurora-Diary-Planning-App) |
+| **9** | Additional Flagship | [**`hiv-youth-counselor-edge-ai`**](https://github.com/mtityox/hiv-youth-counselor-edge-ai) | Offline-first Edge-AI HIV Youth Counselor conversational assistant using Flask (`app.py`) SSE streaming, `run.py` / `start_hivchat.bat` runners, `templates/chat.html`, `Modelfile`, `llama.cpp` server/CLI inference, and quantized `Llama-3.2-1B-Instruct.Q4_K_M.gguf` weights for low-resource (`<8 GB` RAM) environments. | [Repository](https://github.com/mtityox/hiv-youth-counselor-edge-ai) |
 
 ---
 
